@@ -1,0 +1,14 @@
+# Uber收据导出工具依赖包
+# 安装命令: pip install -r requirements.txt
+
+# 邮箱连接和操作
+imapclient==3.0.1
+
+# HTML内容解析
+beautifulsoup4==4.12.3
+
+# 浏览器自动化和文件生成
+playwright==1.55.0
+
+# 环境变量管理
+python-dotenv==1.1.1
